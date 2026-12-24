@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey there, I'm CorgiNelson 📚
 
-<!--
-**CorgiNelson/CorgiNelson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creative coder. Making bits behave.
 
-Here are some ideas to get you started:
+> Software engineer | Kotlin. Diving into Rust. Lithuanian & Danish speaker.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- web performance
+- open source
+- automation
+- ⚡ Into anime
+- 🗣️ Conversational Thai
+- 🧪 Exploring type systems
+- 🔨 Building a local-first app
+- `R`
+- `TypeScript & Next.js`
+- `Java & Kotlin`
+- `Rust & WebAssembly`
+- `Python & FastAPI`
+- `Lua`
+- `Go & Docker`
